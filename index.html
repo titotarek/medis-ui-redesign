@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Medis | Medical Imaging</title>
+    <meta
+      name="description"
+      content="Accessible Medis website redesign closely based on the provided reference screenshots."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Medis home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" focusable="false">
+              <rect x="4" y="4" width="56" height="56" rx="12"></rect>
+              <path
+                d="M11 42V19h8l8 15 8-21 8 29h10"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="4.5"
+              ></path>
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <strong>Medis</strong>
+            <span>Medical Imaging</span>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-navigation"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-navigation" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#solutions">Software solutions</a></li>
+            <li><a href="#news">Events</a></li>
+            <li><a href="#customers">Customers</a></li>
+            <li><a href="#footer">Medis</a></li>
+          </ul>
+          <a class="demo-pill" href="#demo">Request a demo</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section" id="top">
+        <div class="container">
+          <div class="hero-copy">
+            <h1>
+              <span class="accent">Simply</span>
+              <span> Accurate.</span>
+            </h1>
+            <p>
+              For over thirty years, Medis has been developing cardiac imaging
+              software solutions to support healthcare professionals in their CT,
+              MRI, X-Ray, and Ultrasound procedures.
+            </p>
+          </div>
+
+          <div class="hero-actions">
+            <a class="cta cta-solid" href="#solutions">View our products</a>
+            <a class="cta cta-outline" href="#demo">Request your free demo</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="why-visual">
+        <div class="container">
+          <figure class="showcase-image" aria-labelledby="showcase-caption">
+            <div class="showcase-placeholder" role="img" aria-label="Three software product interfaces representing cardiac imaging analysis tools">
+              <div class="showcase-card showcase-card-left" data-label="CT workflow interface">
+                <img src="./assets/images/hero3.png" alt="CT workflow interface preview" />
+              </div>
+              <div class="showcase-card showcase-card-center" data-label="Cardiac imaging platform">
+                <img src="./assets/images/hero1.png" alt="Cardiac imaging platform interface preview" />
+              </div>
+              <div class="showcase-card showcase-card-right" data-label="MRI analysis tools">
+                <img src="./assets/images/hero2.png" alt="MRI analysis tools interface preview" />
+              </div>
+            </div>
+            <figcaption id="showcase-caption">
+              A cross-modality software portfolio spanning MRI, X-ray, CT, and
+              advanced physiological analysis.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="why section" id="customers">
+        <div class="container why-grid">
+          <div class="why-copy">
+            <h2>Why Medis?</h2>
+            <p>
+              For over 30 years, Medis has been providing high quality quantitative
+              analysis solutions for cardiac imaging to the medical community. Our
+              heritage and core values are based on this strong purpose of
+              contributing to a healthier society by providing the right tools to
+              cardiologists, radiologists, researchers, and industry partners.
+            </p>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat">
+              <div class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 5h16v10H4z"></path>
+                  <path d="M8 19h8"></path>
+                  <path d="M12 15v4"></path>
+                  <path d="M9 9l2-2M13 9l2-2"></path>
+                </svg>
+              </div>
+              <h3>30+</h3>
+              <p>Years of meaningful innovation</p>
+            </article>
+
+            <article class="stat">
+              <div class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="8"></circle>
+                  <path d="M4 12h16"></path>
+                  <path d="M12 4a12 12 0 0 1 0 16"></path>
+                  <path d="M12 4a12 12 0 0 0 0 16"></path>
+                </svg>
+              </div>
+              <h3>40+</h3>
+              <p>Countries with a diverse customer base</p>
+            </article>
+
+            <article class="stat">
+              <div class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 3h9l3 3v15H6z"></path>
+                  <path d="M15 3v3h3"></path>
+                  <path d="M9 11h6M9 15h6"></path>
+                </svg>
+              </div>
+              <h3>6,000+</h3>
+              <p>Publications</p>
+            </article>
+
+            <article class="stat">
+              <div class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M8 3h8v16l-4-3-4 3z"></path>
+                </svg>
+              </div>
+              <h3>20+</h3>
+              <p>patents in the field of cardiovascular software</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="solutions section" id="solutions">
+        <div class="container">
+          <div class="section-intro">
+            <h2>Our software solutions</h2>
+            <p>
+              Our cardiac imaging software solutions are innovative,
+              vendor-independent and industry leading.
+            </p>
+          </div>
+
+          <div class="solution-grid">
+            <article class="solution-card">
+              <div class="solution-content">
+                <h3>Medis QFR<sup>&reg;</sup></h3>
+                <p>
+                  Fast, user-friendly, non-invasive coronary physiology powered by AI
+                  deep learning.
+                </p>
+                <div class="card-actions">
+                  <a class="card-button card-button-outline" href="#demo">Read More</a>
+                  <a class="card-button card-button-solid" href="#demo">Request a demo</a>
+                </div>
+              </div>
+              <figure>
+                <img
+                  class="media-image"
+                  src="assets/images/Our%20software%20solutions-left.pn.png"
+                  alt="Medis QFR software interface"
+                />
+                <figcaption>QFR workflow interface for coronary physiology analysis.</figcaption>
+              </figure>
+            </article>
+
+            <article class="solution-card">
+              <div class="solution-content">
+                <h3>Medis Suite MR</h3>
+                <p>
+                  A comprehensive, time-saving, and validated solution for Cardiac MR
+                  post-processing.
+                </p>
+                <div class="card-actions">
+                  <a class="card-button card-button-outline" href="#demo">Read More</a>
+                  <a class="card-button card-button-solid" href="#demo">Request a demo</a>
+                </div>
+              </div>
+              <figure>
+                <img
+                  class="media-image"
+                  src="assets/images/Our-software%20solutions-center.png"
+                  alt="Medis Suite MR interface"
+                />
+                <figcaption>Cardiac MR review with visual and quantitative outputs.</figcaption>
+              </figure>
+            </article>
+
+            <article class="solution-card featured-top">
+              <div class="solution-content">
+                <h3>Medis Suite CT</h3>
+                <p>
+                  The innovative, vendor-independent post-processing software solution
+                  for advanced quantitative analysis of cardiovascular CT cases.
+                </p>
+                <div class="card-actions">
+                  <a class="card-button card-button-outline" href="#demo">Read More</a>
+                  <a class="card-button card-button-solid" href="#demo">Request a demo</a>
+                </div>
+              </div>
+              <figure>
+                <img
+                  class="media-image"
+                  src="assets/images/Our-software%20solutions-right.png"
+                  alt="Medis Suite CT interface"
+                />
+                <figcaption>Vendor-independent CT analysis interface.</figcaption>
+              </figure>
+            </article>
+
+            <article class="solution-card">
+              <div class="solution-content">
+                <h3>Medis Suite XA</h3>
+                <p>
+                  The industry-leading, defacto standard, and vendor-independent
+                  software solution for your coronary and ventricular X-ray analyses.
+                </p>
+                <div class="card-actions">
+                  <a class="card-button card-button-outline" href="#demo">Read More</a>
+                  <a class="card-button card-button-solid" href="#demo">Request a demo</a>
+                </div>
+              </div>
+              <figure>
+                <img
+                  class="media-image"
+                  src="assets/images/Our-software%20solutions-left2.png"
+                  alt="Medis Suite XA interface"
+                />
+                <figcaption>X-ray analysis workflow for coronary and ventricular studies.</figcaption>
+              </figure>
+            </article>
+
+            <article class="solution-card">
+              <div class="solution-content">
+                <h3>Medis Suite Ultrasound</h3>
+                <p>
+                  The new vendor-independent solution for advanced deformation analysis
+                  for cardiac Ultrasound.
+                </p>
+                <div class="card-actions">
+                  <a class="card-button card-button-outline" href="#demo">Read More</a>
+                  <a class="card-button card-button-solid" href="#demo">Request a demo</a>
+                </div>
+              </div>
+              <figure>
+                <img
+                  class="media-image"
+                  src="assets/images/Our-software%20solutions-center2.png"
+                  alt="Medis Suite Ultrasound interface"
+                />
+                <figcaption>Ultrasound deformation analysis with quantitative charts.</figcaption>
+              </figure>
+            </article>
+
+            <article class="solution-card featured-top">
+              <div class="solution-content">
+                <h3>Intravascular</h3>
+                <p>
+                  The innovative, vendor-independent post-processing solution for your
+                  offline evaluation of IVUS and OCT studies.
+                </p>
+                <div class="card-actions">
+                  <a class="card-button card-button-outline" href="#demo">Read More</a>
+                  <a class="card-button card-button-solid" href="#demo">Request a demo</a>
+                </div>
+              </div>
+              <figure>
+                <img
+                  class="media-image"
+                  src="assets/images/Our-software%20solutions-right2.png"
+                  alt="Intravascular interface"
+                />
+                <figcaption>Offline IVUS and OCT evaluation tools.</figcaption>
+              </figure>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="news section" id="news">
+        <div class="container">
+          <div class="news-heading">
+            <div>
+              <h2>The latest news</h2>
+              <p>Stay up-to-date on all news concerning Medis and our software modalities</p>
+            </div>
+            <div class="news-controls" aria-label="News slider controls">
+              <button class="news-control" type="button" data-news-slider-prev aria-label="Show previous news slide">
+                <span aria-hidden="true">&#8249;</span>
+              </button>
+              <button class="news-control" type="button" data-news-slider-next aria-label="Show next news slide">
+                <span aria-hidden="true">&#8250;</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="news-slider" data-news-slider>
+            <article class="news-card news-slide">
+              <figure>
+                <img
+                  class="media-image"
+                  src="assets/images/The-latest-news.left.png"
+                  alt="Conference presentation visual"
+                />
+                <figcaption>Clinical data presented at a cardiovascular congress.</figcaption>
+              </figure>
+              <div class="news-body">
+                <h3>Pioneer IV confirms non-inferiority of Medis QFR<sup>&reg;</sup></h3>
+                <p>
+                  The interim results of the PIONEER IV trial confirm that
+                  quantitative flow ratio is non-inferior in a broad, real-world
+                  population.
+                </p>
+              </div>
+            </article>
+
+            <article class="news-card news-slide">
+              <figure>
+                <img
+                  class="media-image"
+                  src="assets/images/The-latest-news-center.png"
+                  alt="ESC guideline promotional visual"
+                />
+                <figcaption>Guideline-related product communication visual.</figcaption>
+              </figure>
+              <div class="news-body">
+                <h3>Medis QFR<sup>&reg;</sup> in 2024 ESC Guidelines</h3>
+                <p>
+                  Did you know that Medis QFR is recommended by 2024 ESC Guidelines
+                  for the management of chronic coronary syndromes?
+                </p>
+              </div>
+            </article>
+
+            <article class="news-card news-slide">
+              <figure>
+                <img
+                  class="media-image"
+                  src="assets/images/%20The-latest-news-right.png"
+                  alt="Product release visual"
+                />
+                <figcaption>Release update focused on workflow automation improvements.</figcaption>
+              </figure>
+              <div class="news-body">
+                <h3>
+                  Introducing our latest workflow automations and innovations: a new
+                  version of Medis Suite MR
+                </h3>
+                <p>
+                  Want to learn more? The latest release improves efficiency,
+                  consistency, and ease of use for MR post-processing teams.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo section" id="demo">
+        <div class="container demo-layout">
+          <div class="demo-copy">
+            <h2>
+              Request a free <span>demo</span><br />
+              of one of our software solutions
+            </h2>
+            <p>
+              Are you interested in getting a product demonstration from one of our
+              experienced Product Support Specialists? Please use the form to register
+              for a free demo.
+            </p>
+            <ul class="demo-points">
+              <li>See the workflow in a realistic clinical context.</li>
+              <li>Explore the modality that fits your team best.</li>
+              <li>Get guidance from a Medis product specialist.</li>
+            </ul>
+          </div>
+
+          <form class="demo-form" action="#" method="post" aria-label="Request a demo form">
+            <div class="form-grid">
+              <div class="field">
+                <label for="first-name">First Name *</label>
+                <input id="first-name" name="first-name" type="text" required />
+              </div>
+
+              <div class="field">
+                <label for="last-name">Last Name *</label>
+                <input id="last-name" name="last-name" type="text" required />
+              </div>
+
+              <div class="field field-full">
+                <label for="email">Email *</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+
+              <div class="field">
+                <label for="company">Company *</label>
+                <input id="company" name="company" type="text" required />
+              </div>
+
+              <div class="field">
+                <label for="country">Country *</label>
+                <select id="country" name="country" required>
+                  <option value="">Select</option>
+                  <option>Netherlands</option>
+                  <option>Germany</option>
+                  <option>United Kingdom</option>
+                  <option>United States</option>
+                  <option>Japan</option>
+                </select>
+              </div>
+
+              <fieldset class="product-list field-full">
+                <legend>I would like to receive a demo of the following software solution(s) *</legend>
+                <label><input type="checkbox" name="product" value="mr" /> Medis Suite MR</label>
+                <label><input type="checkbox" name="product" value="xa" /> Medis Suite XA</label>
+                <label><input type="checkbox" name="product" value="qfr" /> QFR</label>
+                <label><input type="checkbox" name="product" value="ct" /> Medis Suite CT</label>
+                <label><input type="checkbox" name="product" value="us" /> Medis Suite US</label>
+                <label><input type="checkbox" name="product" value="ivus" /> Intravascular</label>
+              </fieldset>
+
+              <div class="field field-full">
+                <label for="additional">Additional info</label>
+                <textarea id="additional" name="additional" rows="4"></textarea>
+              </div>
+            </div>
+
+            <div class="form-consent">
+              <label class="consent-check" for="policy-agree">
+                <input id="policy-agree" name="policy-agree" type="checkbox" required />
+                <span>
+                  By providing your information and continuing, you agree to Medis'
+                  Terms of Use and Privacy Policy *
+                </span>
+              </label>
+            </div>
+            <button class="form-button" type="submit">Request your demo</button>
+            <p class="required-note">* Required</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand footer-brand-link" href="#top" aria-label="Medis home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 64 64" focusable="false">
+                <rect x="4" y="4" width="56" height="56" rx="12"></rect>
+                <path
+                  d="M11 42V19h8l8 15 8-21 8 29h10"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="4.5"
+                ></path>
+              </svg>
+            </span>
+            <span class="brand-copy">
+              <strong>Medis</strong>
+              <span>Medical Imaging</span>
+            </span>
+          </a>
+        </div>
+
+        <div>
+          <h3>Software Solutions</h3>
+          <ul>
+            <li><a href="#solutions">Medis QFR</a></li>
+            <li><a href="#solutions">Medis Suite XA</a></li>
+            <li><a href="#solutions">Medis Suite Ultrasound</a></li>
+            <li><a href="#solutions">Medis Suite MR</a></li>
+            <li><a href="#solutions">Medis Suite CT</a></li>
+            <li><a href="#solutions">Intravascular</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Academy</h3>
+          <ul>
+            <li><a href="#news">Webinars</a></li>
+            <li><a href="#news">Demonstration videos</a></li>
+            <li><a href="#news">Scientific blogs</a></li>
+            <li><a href="#news">Interviews</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Events</h3>
+          <ul>
+            <li><a href="#news">Vacancies</a></li>
+            <li><a href="#footer">About Medis</a></li>
+            <li><a href="#news">News</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="#demo">Request a demo</a></li>
+            <li><a href="#demo">Request a trial</a></li>
+            <li><a href="#demo">Technical Support</a></li>
+            <li><a href="#demo">More information</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Connect with us on social media</h3>
+          <ul class="social-list">
+            <li><a href="#" aria-label="X">X</a></li>
+            <li><a href="#" aria-label="LinkedIn">in</a></li>
+            <li><a href="#" aria-label="YouTube">▶</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-copy">
+          <p>&copy; <span id="year">2025</span> Medis Medical Imaging Systems B.V. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
